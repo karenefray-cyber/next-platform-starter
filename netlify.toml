@@ -1,3 +1,18 @@
 [build]
   publish = ".next"
   command = "npm run build"
+
+[functions]
+  directory = "netlify/functions"
+
+# Stripe Configuration
+# IMPORTANT: Set STRIPE_SECRET_KEY in Netlify UI:
+# Site Settings > Environment variables > Add a variable
+# Key: STRIPE_SECRET_KEY
+# Value: Your Stripe secret key (starts with sk_test_ for test mode or sk_live_ for production)
+# Get your key from: https://dashboard.stripe.com/apikeys
+
+# Form notification settings
+# Note: Email notifications for forms should be configured in the Netlify UI:
+# Site Settings > Forms > Form notifications > Add notification > Email notification
+# Configure to send submissions from "contact" form to karenefray@gmail.com
